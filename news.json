@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Запуск сайта!",
+    "text": "Мы открылись. Здесь будут новости, обновления и полезные материалы.",
+    "image": "https://picsum.photos/seed/news1/800/400",
+    "author": "admin",
+    "verified": true,
+    "date": "2025-01-15",
+    "comments": [
+      { "author": "user123", "text": "Отличный старт! 🚀" }
+    ]
+]
