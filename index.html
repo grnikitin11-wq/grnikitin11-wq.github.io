@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Новости сайта</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>📰 Новости</h1>
+  <p class="subtitle">Только проверенные авторы могут публиковать</p>
+</header>
+
+<main>
+  <!-- Лента новостей -->
+  <section id="news-feed"></section>
+
+  <!-- Форма заявки на публикацию -->
+  <section class="form-section">
+    <h2>✍️ Предложить новость</h2>
+    <p class="hint">
+      Заявка уйдёт на модерацию.
+      Публикация появится после проверки администратором.
+    </p>
+
+    <form id="news-form">
+      <label>Заголовок
+        <input type="text" id="title" required maxlength="100" />
+      </label>
+
+      <label>Текст новости
+        <textarea id="text" rows="5" required maxlength="2000"></textarea>
+      </label>
+
+      <label>Ссылка на картинку (URL)
+        <input type="url" id="image" placeholder="https://..." />
+      </label>
+
+      <label>Ваш ник на GitHub
+        <input type="text" id="author" required placeholder="username" />
+      </label>
+
+      <button type="submit">Отправить на модерацию</button>
+    </form>
+
+    <div id="form-status"></div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Школа · GitHub Pages</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
